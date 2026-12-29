@@ -1,5 +1,26 @@
 ![Skills](assets/cover.png)
 
+# find-references 한국판
+
+[ibelick/skills](https://github.com/ibelick/skills)(Julien Thibeaut, MIT)의 `find-references`가 한국 자료도 찾도록 고친 사본입니다. 나머지 스킬은 원본 그대로입니다.
+
+```sh
+npx -y skills add seaflo42-coder/find-references-korea --skill find-references -g -a claude-code -y
+```
+
+Codex는 `claude-code`를 `codex`로 바꿉니다. Node 18 이상과 Chrome, Edge, Brave, Chromium 중 하나가 필요합니다.
+
+**바뀐 점**
+
+- `korea` 검색 추가: 디자인플러스, 타이포그래피 서울, 국립중앙박물관, 국가유산청. 계정이나 키가 필요 없습니다.
+- `appstore`를 한국어로 찾으면 한국 앱스토어에서 찾습니다.
+- 한국어로 부탁하면 한국 자료를 함께 넣도록 안내문을 고쳤습니다.
+- 자동 수집을 막아 둔 노트폴리오 갤러리는 열지 않습니다.
+
+출처가 살아 있는지는 `node skills/find-references/korea.test.mjs`로 봅니다. 찾은 이미지의 권리는 각 원작자와 기관에 있으니 쓰기 전에 이용 조건을 확인하세요.
+
+아래는 원본 설명입니다.
+
 # Skills
 
 Making things with agents.
