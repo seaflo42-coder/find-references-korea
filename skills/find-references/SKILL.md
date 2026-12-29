@@ -61,9 +61,19 @@ What the script can open, for whatever the reference needs:
 
 - `gallery <page>`: every image on any page. `--main` after the address keeps only its own image.
 - `sites <url> <url> …`: real websites, screenshotted live. If they want websites, use mostly this.
-- `appstore`: screens of real apps.
+- `appstore`: screens of real apps. A Korean query searches the Korean store.
+- `korea <한국어 낱말>`: Korean work, searched in Korean. 디자인플러스 and 타이포그래피 서울 for today's
+  packaging, branding and type; the National Museum of Korea and the heritage register for objects,
+  paintings and patterns. One plain noun works best: 패키지, 보자기, 민화.
 - `commons`, `museum`, `vam`, `nasa`: open collections (Wikimedia; The Met and Cleveland; the V&A;
   space and flight). Useful for a known work or for history, never a must.
+
+**Korean references.** When the user writes in Korean, or the thing is Korean, make Korean finds a real
+part of the board unless they ask otherwise. Search the web in Korean as well as in English, for the
+names of studios, brands and projects (`○○ 패키지 리뉴얼 디자인 스튜디오`), and add two or three `korea`
+lines with different nouns. A press result shows one article's lead image: run `gallery` on the good
+articles for the rest, and credit the studio the article names, not the magazine. `museum`, `vam` and
+`nasa` find nothing in Korean: ask them in English (`Korean wrapping cloth`).
 
 Go far as well as near: the same thing in another field, another century, another culture. Those
 finds are often the best on the board.
